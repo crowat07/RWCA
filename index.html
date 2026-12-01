@@ -61,6 +61,7 @@
 
                 <div class="flex flex-col lg:flex-row items-center justify-end gap-5 lg:gap-6">
                     <label for="theme-toggle" class="flex items-center cursor-pointer gap-2">
+                        <span class="sr-only">Activar modo oscuro</span>
                         <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
                         </svg>
@@ -103,7 +104,8 @@
                 </p>
 
                 <form role="search" class="mt-8 max-w-2xl mx-auto flex flex-col sm:flex-row gap-2 sm:p-2 sm:bg-white sm:border sm:border-slate-300 sm:rounded-lg sm:shadow-xl sm:shadow-slate-900/5 sm:focus-within:border-red-600 dark:sm:bg-slate-900 dark:sm:border-slate-700">
-                    <input type="search" aria-label="Buscar cursos, temas o preguntas" placeholder="Busca cursos, temas o preguntas..." class="w-full sm:flex-1 min-w-0 px-4 py-3 rounded-md bg-white border border-slate-300 sm:border-0 sm:bg-transparent focus:outline-none focus:ring-2 focus:ring-red-600/30 sm:focus:ring-0 dark:bg-slate-900 dark:border-slate-700 sm:dark:bg-transparent dark:text-white dark:placeholder-slate-500">
+                    <label for="buscador" class="sr-only">Buscar cursos, temas o preguntas</label>
+                    <input type="search" id="buscador" placeholder="Busca cursos, temas o preguntas..." class="w-full sm:flex-1 min-w-0 px-4 py-3 rounded-md bg-white border border-slate-300 sm:border-0 sm:bg-transparent focus:outline-none focus:ring-2 focus:ring-red-600/30 sm:focus:ring-0 dark:bg-slate-900 dark:border-slate-700 sm:dark:bg-transparent dark:text-white dark:placeholder-slate-500">
                     <button type="submit" class="px-7 py-3 bg-red-600 text-white font-semibold rounded-md hover:bg-red-700 transition-colors">Buscar</button>
                 </form>
             </div>
@@ -234,7 +236,7 @@
                 <p class="mt-4 max-w-xl text-lg text-slate-600 dark:text-slate-400">Comparte conocimientos y conecta con otros estudiantes.</p>
                 <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
                     <article class="group overflow-hidden rounded-lg bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition duration-300">
-                        <img src="./imagenes/preguntas.svg" alt="" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
+                        <img src="./imagenes/preguntas.svg" alt="Ilustración de foro de preguntas entre estudiantes" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
                         <div class="p-6">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Preguntas</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">¿Te trabaste en un tema? Publica tu duda y ayuda a otros a resolver las suyas.</p>
@@ -246,7 +248,7 @@
                         </div>
                     </article>
                     <article class="group overflow-hidden rounded-lg bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition duration-300">
-                        <img src="./imagenes/grupos.svg" alt="" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
+                        <img src="./imagenes/grupos.svg" alt="Ilustración de un grupo de estudio colaborativo" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
                         <div class="p-6">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Grupos de estudio</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Reúnete con personas que aprenden lo mismo que tú y avancen juntos.</p>
@@ -258,7 +260,7 @@
                         </div>
                     </article>
                     <article class="group overflow-hidden rounded-lg bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition duration-300">
-                        <img src="./imagenes/experiencias.svg" alt="" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
+                        <img src="./imagenes/experiencias.svg" alt="Ilustración de estudiantes compartiendo experiencias" loading="lazy" class="w-full aspect-[3/2] object-cover dark:brightness-75">
                         <div class="p-6">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white">Experiencias</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">Cuenta qué aprendiste, qué te costó y cómo lograste superarlo.</p>
@@ -279,7 +281,7 @@
                 <p class="mt-4 max-w-xl text-lg text-slate-600 dark:text-slate-400">Material de apoyo para seguir aprendiendo.</p>
                 <div class="mt-10 grid grid-cols-1 gap-6">
                     <article class="flex flex-col sm:flex-row overflow-hidden rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                        <img src="./imagenes/guias.svg" alt="" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
+                        <img src="./imagenes/guias.svg" alt="Ilustración de guías de estudio paso a paso" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
                         <div class="flex-1 flex flex-col justify-center p-6 md:p-12">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white md:text-3xl">Guías</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed md:text-lg">Explicaciones paso a paso para entender cada tema desde lo básico, a tu propio ritmo.</p>
@@ -291,7 +293,7 @@
                         </div>
                     </article>
                     <article class="flex flex-col sm:flex-row sm:flex-row-reverse overflow-hidden rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                        <img src="./imagenes/ejercicios.svg" alt="" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
+                        <img src="./imagenes/ejercicios.svg" alt="Ilustración de ejercicios prácticos" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
                         <div class="flex-1 flex flex-col justify-center p-6 md:p-12">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white md:text-3xl">Ejercicios</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed md:text-lg">Pon a prueba lo que sabes con práctica que refuerza cada concepto.</p>
@@ -303,7 +305,7 @@
                         </div>
                     </article>
                     <article class="flex flex-col sm:flex-row overflow-hidden rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                        <img src="./imagenes/lecturas.svg" alt="" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
+                        <img src="./imagenes/lecturas.svg" alt="Ilustración de lecturas y libros recomendados" loading="lazy" class="w-full sm:w-1/2 aspect-[3/2] sm:aspect-auto sm:min-h-[260px] object-cover dark:brightness-75">
                         <div class="flex-1 flex flex-col justify-center p-6 md:p-12">
                             <h3 class="font-display text-xl font-bold text-slate-950 dark:text-white md:text-3xl">Lecturas</h3>
                             <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed md:text-lg">Material recomendado para profundizar en los temas que más te interesan.</p>
@@ -416,20 +418,20 @@
                         <fieldset>
                             <legend class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">¿Cómo te identificas? *</legend>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="perfil" value="Estudiante" class="sr-only peer" required>
+                                <label for="perfil-estudiante" class="cursor-pointer">
+                                    <input type="radio" id="perfil-estudiante" name="perfil" value="Estudiante" class="sr-only peer" required>
                                     <span class="block text-center py-3 px-4 rounded-md border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-medium transition peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white dark:peer-checked:border-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 peer-focus-visible:ring-4 peer-focus-visible:ring-red-600/20">
                                         Estudiante
                                     </span>
                                 </label>
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="perfil" value="Profesor" class="sr-only peer">
+                                <label for="perfil-profesor" class="cursor-pointer">
+                                    <input type="radio" id="perfil-profesor" name="perfil" value="Profesor" class="sr-only peer">
                                     <span class="block text-center py-3 px-4 rounded-md border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-medium transition peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white dark:peer-checked:border-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 peer-focus-visible:ring-4 peer-focus-visible:ring-red-600/20">
                                         Profesor
                                     </span>
                                 </label>
-                                <label class="cursor-pointer">
-                                    <input type="radio" name="perfil" value="Visitante" class="sr-only peer">
+                                <label for="perfil-visitante" class="cursor-pointer">
+                                    <input type="radio" id="perfil-visitante" name="perfil" value="Visitante" class="sr-only peer">
                                     <span class="block text-center py-3 px-4 rounded-md border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 font-medium transition peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white dark:peer-checked:border-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 peer-focus-visible:ring-4 peer-focus-visible:ring-red-600/20">
                                         Solo visito
                                     </span>
@@ -458,24 +460,24 @@
                         <fieldset class="mb-5">
                             <legend class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Áreas relacionadas <span class="text-slate-400 font-normal">(Puedes marcar varias)</span></legend>
                             <div class="flex flex-wrap gap-2">
-                                <label class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
-                                    <input type="checkbox" name="areas[]" value="Programación" class="w-4 h-4 accent-red-600">
+                                <label for="area-programacion" class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
+                                    <input type="checkbox" id="area-programacion" name="areas[]" value="Programación" class="w-4 h-4 accent-red-600">
                                     Programación
                                 </label>
-                                <label class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
-                                    <input type="checkbox" name="areas[]" value="Matemáticas" class="w-4 h-4 accent-red-600">
+                                <label for="area-matematicas" class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
+                                    <input type="checkbox" id="area-matematicas" name="areas[]" value="Matemáticas" class="w-4 h-4 accent-red-600">
                                     Matemáticas
                                 </label>
-                                <label class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
-                                    <input type="checkbox" name="areas[]" value="Idiomas" class="w-4 h-4 accent-red-600">
+                                <label for="area-idiomas" class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
+                                    <input type="checkbox" id="area-idiomas" name="areas[]" value="Idiomas" class="w-4 h-4 accent-red-600">
                                     Idiomas
                                 </label>
-                                <label class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
-                                    <input type="checkbox" name="areas[]" value="Diseño" class="w-4 h-4 accent-red-600">
+                                <label for="area-diseno" class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
+                                    <input type="checkbox" id="area-diseno" name="areas[]" value="Diseño" class="w-4 h-4 accent-red-600">
                                     Diseño
                                 </label>
-                                <label class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
-                                    <input type="checkbox" name="areas[]" value="Otros" class="w-4 h-4 accent-red-600">
+                                <label for="area-otros" class="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300 px-4 py-2 rounded-full border border-slate-300 dark:border-slate-700 hover:border-slate-500 transition-colors">
+                                    <input type="checkbox" id="area-otros" name="areas[]" value="Otros" class="w-4 h-4 accent-red-600">
                                     Otros
                                 </label>
                             </div>
@@ -490,8 +492,8 @@
                         </div>
 
                         <div>
-                            <label class="flex items-start gap-3 cursor-pointer">
-                                <input type="checkbox" name="terminos" value="1" class="w-4 h-4 mt-0.5 accent-red-600" required>
+                            <label for="terminos" class="flex items-start gap-3 cursor-pointer">
+                                <input type="checkbox" id="terminos" name="terminos" value="1" class="w-4 h-4 mt-0.5 accent-red-600" required>
                                 <span class="text-sm text-slate-600 dark:text-slate-400">Acepto el tratamiento de mis datos personales según la política de privacidad. *</span>
                             </label>
                         </div>
@@ -526,8 +528,10 @@
     <a href="https://wa.me/51999999999?text=Hola%2C%20tengo%20una%20consulta%20sobre%20Rupedu"
        target="_blank"
        rel="noopener noreferrer"
+       title="Contactar por WhatsApp"
        aria-label="Contactar por WhatsApp"
        class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full bg-green-600 text-white shadow-lg hover:bg-green-700 hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-green-600/40 transition-all duration-300">
+        <span class="sr-only">Contactar por WhatsApp</span>
         <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12.031 2C6.508 2 2.016 6.492 2.016 12.015c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.522 0 10.015-4.493 10.015-10.015 0-2.675-1.042-5.19-2.934-7.082A9.95 9.95 0 0 0 12.031 2zm5.847 14.236c-.246.693-1.432 1.326-1.99 1.41-.506.076-1.163.108-1.878-.118-.434-.138-.99-.322-1.703-.63-2.997-1.294-4.954-4.316-5.104-4.516-.15-.2-1.219-1.622-1.219-3.094 0-1.472.771-2.196 1.045-2.496.274-.3.598-.375.797-.375.199 0 .399.002.573.01.184.009.431-.07.674.515.249.6.847 2.067.922 2.217.075.15.125.325.025.525-.1.2-.15.325-.299.5-.15.175-.315.39-.449.524-.15.15-.306.313-.131.613.175.3.776 1.281 1.666 2.075 1.145 1.022 2.11 1.339 2.409 1.489.299.15.474.125.648-.075.175-.2.748-.873.947-1.173.199-.3.399-.25.673-.15.274.1 1.745.823 2.044.973.299.15.499.225.573.35.075.125.075.724-.171 1.417z"/>
         </svg>
