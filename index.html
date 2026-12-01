@@ -170,59 +170,64 @@
             </div>
         </section>
 
-        <section id="cursos" class="scroll-mt-20 py-14 md:py-20 bg-[radial-gradient(circle,rgba(100,116,139,0.22)_1px,transparent_1px)] [background-size:22px_22px] bg-slate-200 dark:bg-slate-950">
-            <div class="max-w-6xl mx-auto px-5">
-                <h2 class="font-display text-3xl md:text-4xl font-bold tracking-tight text-slate-950 dark:text-white">
+        <section id="cursos" class="scroll-mt-20 py-14 md:py-20 relative overflow-hidden bg-slate-900 dark:bg-slate-950">
+            <video autoplay loop muted playsinline aria-hidden="true" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+                <source src="./video/VideoAbstracto.mp4" type="video/mp4">
+            </video>
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-slate-950/60"></div>
+
+            <div class="relative z-10 max-w-6xl mx-auto px-5">
+                <h2 class="font-display text-3xl md:text-4xl font-bold tracking-tight text-white">
                     Explora por categorías
                 </h2>
             </div>
 
-            <div class="mt-10 max-w-6xl mx-auto px-5">
+            <div class="relative z-10 mt-10 max-w-6xl mx-auto px-5">
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Cursos populares</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Descubre los cursos más elegidos.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Descubre los cursos más elegidos.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Nuevos</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Recomendados</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
 
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Programación</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Aprende a programar y desarrolla tus ideas.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Aprende a programar y desarrolla tus ideas.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">HTML y CSS</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">JavaScript</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Python</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
 
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5H6l7 7-7 7h12"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Matemáticas</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Refuerza tus conocimientos.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Refuerza tus conocimientos.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Álgebra</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Cálculo</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Estadística</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
 
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Idiomas</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Aprende nuevos idiomas.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Aprende nuevos idiomas.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Inglés</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Portugués</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Francés</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
 
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8a2.1 2.1 0 00-3-3L5 16zM14 7l3 3"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Diseño</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Aprende conceptos de diseño gráfico.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Aprende conceptos de diseño gráfico.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Color</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Tipografía</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Composición</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
 
-                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
+                    <article class="group flex flex-col p-6 md:p-8 rounded-lg bg-slate-50/90 dark:bg-slate-950/85 backdrop-blur-md border border-slate-200 dark:border-slate-800 border-t-4 border-t-slate-900 dark:border-t-slate-600 hover:border-t-red-600 dark:hover:border-t-red-500 hover:shadow-lg transition duration-300">
                         <svg class="w-7 h-7 text-red-600 dark:text-red-500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM17 14v6M14 17h6"/></svg>
                         <h3 class="mt-8 font-display text-xl font-bold text-slate-950 dark:text-white">Otros temas</h3>
-                        <p class="mt-2 text-slate-500 dark:text-slate-400">Descubre más materias.</p>
+                        <p class="mt-2 text-slate-600 dark:text-slate-400">Descubre más materias.</p>
                         <div class="flex-1"><ul class="mt-5 flex flex-wrap gap-2"><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Ciencias</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Historia</li><li class="px-3 py-1 text-xs font-medium rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Negocios</li></ul></div>
                         <span aria-hidden="true" class="self-end mt-6 text-xl text-slate-400 transition-all group-hover:translate-x-1 group-hover:text-red-600">→</span>
                     </article>
